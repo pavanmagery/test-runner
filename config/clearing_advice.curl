@@ -1,0 +1,13 @@
+curl -s \
+  -o - \
+  -w "\n%{http_code}" \
+  -X POST https://localhost:8080/api/clearing \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -d '{
+    "cardId": "{cardId}",
+    "amount": {txnAmt},
+    "authRequPtid": "{authRequPtid}",
+    "processorLifeCycleId": "{processorLifeCycleId}",
+    "clearingPtid": "{clearingPtid}"
+  }'

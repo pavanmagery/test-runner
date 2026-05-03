@@ -1,0 +1,9 @@
+{
+  "authMode": "SEQUENTIAL",
+  "clearingMode": "SEQUENTIAL",
+  "concurrentSeats": 4,
+  "authCurlTemplateFile": "config/auth_request.curl",
+  "clearingCurlTemplateFile": "config/clearing_advice.curl",
+  "timeoutSeconds": 30,
+  "resultsFile": "/results/test_results.json"
+}

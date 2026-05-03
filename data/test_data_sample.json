@@ -1,0 +1,25 @@
+{
+  "card_txns": [
+    {
+      "cardId": "CARD-001",
+      "txnAmt": 0.25,
+      "authRequPtid": "AUTH-PTID-001",
+      "processorLifeCycleId": "LIFECYCLE-001",
+      "clearingPtid": "CLR-PTID-001"
+    },
+    {
+      "cardId": "CARD-002",
+      "txnAmt": 1.50,
+      "authRequPtid": "AUTH-PTID-002",
+      "processorLifeCycleId": "LIFECYCLE-002",
+      "clearingPtid": "CLR-PTID-002"
+    },
+    {
+      "cardId": "CARD-003",
+      "txnAmt": 99.99,
+      "authRequPtid": "AUTH-PTID-003",
+      "processorLifeCycleId": "LIFECYCLE-003",
+      "clearingPtid": "CLR-PTID-003"
+    }
+  ]
+}
